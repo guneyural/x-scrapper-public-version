@@ -1,0 +1,36 @@
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.venv/
+ENV/
+
+# Data (scraped content)
+data/tweets/*.jsonl
+data/tweets/state.json
+data/tweets/enrichment_state.json
+
+# Selenium/Chrome
+chrome_profile/
+*.log
+chromedriver
+.wdm/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.bak
+.cache/
